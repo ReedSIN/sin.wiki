@@ -9,6 +9,7 @@ There are a lot of things we need to do. But being a small team we probably want
 - Document with this Wiki.
 - Rewrite auth
 - Add admin pages for existing web (esp for user factors)
+- Backups
 
 ## Low Priority
 - Create visualizations for elections
